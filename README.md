@@ -76,3 +76,5 @@ streamlit run app.py
 ## Disclaimer
 
 This project is developed for educational and research purposes only and should not be considered a substitute for professional medical advice.
+
+## Built for SDP Course - ML & DL course (SEM 4)
